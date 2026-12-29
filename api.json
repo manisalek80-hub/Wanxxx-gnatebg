@@ -1,4 +1,4 @@
 {
   "base_url": "http://papsky.queen-official.com:2274",
-  "ws_url": "ws://papsky.queen-official.com:2274"
+  "ws_url": "ws://papsky.queen-official.com:3000/ws"
 }
